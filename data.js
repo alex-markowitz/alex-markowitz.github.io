@@ -18,12 +18,12 @@ const SITE_DATA = {
   profile: {
     name: "Alexander Markowitz",
     title: "PhD",
-    role: "Clinical Bioinformatics Scientist",
-    affiliation: "Children's Hospital Los Angeles",
+    role: "Director of Clinical Data Science",
+    affiliation: "Children's Hospital Los Angeles / Keck School of Medicine of USC",
     location: "Los Angeles, CA",
     email: "alexmarkowitz@icloud.com",
     tagline: "Building AI systems that improve pediatric diagnostics",
-    description: "I develop machine learning tools for clinical workflows, specializing in digital pathology, genomics, and translational informatics.",
+    description: "I lead clinical data science for the Center for Personalized Medicine at Children's Hospital Los Angeles and serve as an Assistant Professor at the Keck School of Medicine of USC, focusing on translational informatics, digital pathology, and pediatric precision medicine.",
     domains: [
       "AI/ML",
       "Digital Pathology",
@@ -44,9 +44,15 @@ const SITE_DATA = {
   // ==========================================================================
   timeline: [
     {
-      title: "Clinical Bioinformatics Scientist",
-      organization: "Children's Hospital Los Angeles",
-      description: "Leading projects in personalized medicine, pathology informatics, and ML pipeline development",
+      title: "Director of Clinical Data Science",
+      organization: "Center for Personalized Medicine, Children's Hospital Los Angeles",
+      description: "Leading clinical data science, translational informatics, and scalable data systems for pediatric precision medicine",
+      current: true
+    },
+    {
+      title: "Assistant Professor of Clinical Pathology",
+      organization: "Keck School of Medicine of USC",
+      description: "Dual appointment in Pathology and Laboratory Medicine and Population and Public Health Sciences",
       current: true
     },
     {
@@ -102,26 +108,39 @@ const SITE_DATA = {
   // ==========================================================================
   publications: [
     {
-      year: 2024,
-      title: "Methylation Array Analysis Pipeline for CNS Tumor Classification",
-      authors: "Markowitz A, et al.",
-      journal: "medRxiv",
-      note: "preprint",
-      url: "https://www.medrxiv.org/content/10.1101/2024.01.25.24301176v1"
+      year: 2026,
+      title: "Metabolic and molecular correlates of medulloblastoma: Identification of molecular groups using in vivo 1H-MR spectroscopy",
+      authors: "Tamrazi B, Markowitz AL, Margol AS, Nelson MD, Krieger MD, Snuderl M, Ji J, Cen SY, Cotter J, Blüml S",
+      journal: "Neuro-Oncology",
+      url: "https://doi.org/10.1093/neuonc/noag101"
+    },
+    {
+      year: 2025,
+      title: "Genome-wide cfDNA fragmentation patterns in cerebrospinal fluid informs medulloblastoma subtypes",
+      authors: "Markowitz AL, Munugula C, Christodoulou E, Ji J, Xu L, Cotter JA, Yellapantula V",
+      journal: "npj Precision Oncology",
+      url: "https://www.nature.com/articles/s41698-025-01067-5"
+    },
+    {
+      year: 2025,
+      title: "CNS methylation classifiers may misclassify normal developing cerebellar cortex as medulloblastoma",
+      authors: "Cotter JA, Markowitz AL, Castaneda E, Yen C, Ostrow G, Hawes D, Ji J",
+      journal: "Acta Neuropathologica",
+      url: "https://link.springer.com/article/10.1007/s00401-025-02907-1"
+    },
+    {
+      year: 2025,
+      title: "Concurrent copy number variant analysis improves diagnostic yield in a diverse cohort of pediatric patients undergoing clinical constitutional exome sequencing",
+      authors: "Hahn E, Dharmadhikari AV, Markowitz AL, et al.",
+      journal: "npj Genomic Medicine",
+      url: "https://pubmed.ncbi.nlm.nih.gov/39984494/"
     },
     {
       year: 2024,
-      title: "AI-Driven Tumor Classification and Risk Stratification Models",
-      authors: "[Authors]",
-      journal: "Journal",
+      title: "iSubGen generates integrative disease subtypes by pairwise similarity assessment",
+      authors: "Fox NS, Tian M, Markowitz AL, Haider S, Li CH, Boutros PC",
+      journal: "Cell Reports Methods",
       url: "https://pubmed.ncbi.nlm.nih.gov/39447572/"
-    },
-    {
-      year: 2020,
-      title: "Tonotopic variation in the conductance of delayed-rectifier and A-type potassium channels in auditory neurons",
-      authors: "Markowitz AL, Bhattacharya A, Bhattacharya N, Bhattacharya J, Bhattacharya S, Bhattacharya M, Kalluri R",
-      journal: "eLife",
-      url: "https://elifesciences.org/articles/55378"
     }
   ],
 

@@ -33,7 +33,7 @@ Find the `<!-- Hero Section -->` around line 154. Update:
 ```html
 <!-- Affiliation badge -->
 <div class="inline-flex items-center...">
-  Clinical Bioinformatics Scientist at CHLA  <!-- Change affiliation -->
+  Director of Clinical Data Science at CHLA · Assistant Professor at USC  <!-- Change affiliation -->
 </div>
 
 <!-- Main heading -->
