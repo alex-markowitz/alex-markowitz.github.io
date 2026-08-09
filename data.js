@@ -82,14 +82,11 @@ const SITE_DATA = {
       ]
     },
     {
-      title: "Tumor Classification & Risk Stratification",
-      tags: ["AI/ML", "Oncology", "Risk Stratification"],
-      problem: "Pediatric tumor prognosis relies on limited clinical markers, missing molecular insights.",
-      solution: "AI-driven models integrating genomic and clinical data for improved tumor classification and patient risk stratification.",
-      role: "Model development and validation",
-      links: [
-        { label: "Paper", url: "https://pubmed.ncbi.nlm.nih.gov/39447572/", type: "paper" }
-      ]
+      title: "Classiflow: Promotion-Gated Clinical AI",
+      tags: ["Clinical AI", "MLOps", "Model Governance"],
+      problem: "Clinical machine-learning models require reproducible validation, transparent versioning, and safeguards before they can support patient-facing workflows.",
+      solution: "A promotion-gated framework for versioned multimodal models, with governed evaluation and explicit quality controls between research, validation, and clinical integration.",
+      role: "Clinical data science and model governance"
     },
     {
       title: "Biophysical Encoding of Sound Intensity",
