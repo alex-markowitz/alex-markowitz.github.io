@@ -89,8 +89,8 @@
         <!-- Desktop Navigation -->
         <nav class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
           <a href="#about" class="nav-link">About</a>
-          <a href="#projects" class="nav-link">Projects</a>
           <a href="#publications" class="nav-link">Publications</a>
+          <a href="#projects" class="nav-link">Projects</a>
           <a href="#skills" class="nav-link">Skills</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
@@ -120,8 +120,8 @@
     >
       <div class="px-4 py-4 space-y-2">
         <a href="#about" class="mobile-nav-link">About</a>
-        <a href="#projects" class="mobile-nav-link">Projects</a>
         <a href="#publications" class="mobile-nav-link">Publications</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
         <a href="#skills" class="mobile-nav-link">Skills</a>
         <a href="#contact" class="mobile-nav-link">Contact</a>
       </div>
@@ -280,130 +280,6 @@
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="py-20">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <h2 class="section-heading">Projects</h2>
-        <p class="text-gray-600 max-w-2xl mb-12">
-          Selected work in clinical AI, genomics, and translational informatics.
-        </p>
-
-        <div class="grid md:grid-cols-2 gap-8">
-          <!-- Project 1: cfDNA Fragmentomics -->
-          <article class="project-card">
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="project-tag">Liquid Biopsy</span>
-              <span class="project-tag">cfDNA</span>
-              <span class="project-tag">Medulloblastoma</span>
-            </div>
-            <h3 class="text-xl font-semibold text-gray-900 mb-3">
-              cfDNA Fragmentomics for Medulloblastoma Subtyping
-            </h3>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Problem:</strong> Invasive tissue biopsies are required for CNS tumor molecular subtyping, limiting diagnostic options.
-            </p>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Solution:</strong> Developed a cfDNA fragmentomics framework that identifies genome-wide fragmentation signatures in cerebrospinal fluid predictive of medulloblastoma molecular subtypes, achieving near-perfect classification accuracy (AUC = 0.94).
-            </p>
-            <p class="text-gray-600 mb-6">
-              <strong class="text-gray-700">Role:</strong> First author, lead developer
-            </p>
-            <div class="flex flex-wrap gap-3">
-              <a href="https://www.nature.com/articles/s41698-025-01067-5" target="_blank" rel="noopener" class="project-link">
-                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                Paper (npj Precis. Onc.)
-              </a>
-              <a href="https://github.com/amarkowitzchla/project-mb-mrs-classification" target="_blank" rel="noopener" class="project-link">
-                <svg class="w-4 h-4 mr-1.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                GitHub
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 2: MAA Pipeline -->
-          <article class="project-card">
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="project-tag">Methylation</span>
-              <span class="project-tag">MLOps</span>
-              <span class="project-tag">Clinical</span>
-            </div>
-            <h3 class="text-xl font-semibold text-gray-900 mb-3">
-              Methylation Array Analysis (MAA) Pipeline
-            </h3>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Problem:</strong> Manual classification of CNS tumors is time-consuming and inconsistent across institutions.
-            </p>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Solution:</strong> Developed an MLOps framework for DNA methylation-based CNS tumor classification with continuous training and validation pipelines, classifying over 100 cancer types. Used weekly by CHLA's integrated neuro-oncology tumor board.
-            </p>
-            <p class="text-gray-600 mb-6">
-              <strong class="text-gray-700">Role:</strong> Lead developer and clinical integration
-            </p>
-            <div class="flex flex-wrap gap-3">
-              <a href="https://www.medrxiv.org/content/10.1101/2024.01.25.24301176v1" target="_blank" rel="noopener" class="project-link">
-                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                Preprint
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 3: iSubGen -->
-          <article class="project-card">
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="project-tag">Multi-omics</span>
-              <span class="project-tag">Subtyping</span>
-              <span class="project-tag">Algorithm</span>
-            </div>
-            <h3 class="text-xl font-semibold text-gray-900 mb-3">
-              iSubGen: Integrative Disease Subtyping
-            </h3>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Problem:</strong> Disease subtyping often relies on single data modalities, missing insights from multi-modal data.
-            </p>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Solution:</strong> Contributed to iSubGen, an integrative subtyping algorithm that leverages pairwise similarity across genomic, transcriptomic, proteomic, and clinical data to identify disease subtypes even with incomplete data.
-            </p>
-            <p class="text-gray-600 mb-6">
-              <strong class="text-gray-700">Role:</strong> Contributor
-            </p>
-            <div class="flex flex-wrap gap-3">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/39447572/" target="_blank" rel="noopener" class="project-link">
-                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                Paper (Cell Rep Methods)
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 4: Clinical Genomics -->
-          <article class="project-card">
-            <div class="flex flex-wrap gap-2 mb-4">
-              <span class="project-tag">CNV Analysis</span>
-              <span class="project-tag">Exome</span>
-              <span class="project-tag">Optical Genome Mapping</span>
-            </div>
-            <h3 class="text-xl font-semibold text-gray-900 mb-3">
-              Clinical Genomics & CNV Analysis
-            </h3>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Problem:</strong> Copy-number variants are often missed or misclassified in standard clinical exome sequencing workflows.
-            </p>
-            <p class="text-gray-600 mb-4">
-              <strong class="text-gray-700">Solution:</strong> Co-led studies demonstrating that concurrent CNV analysis during exome sequencing increases diagnostic yield, and that optical genome mapping improves interpretation of complex CNVs.
-            </p>
-            <p class="text-gray-600 mb-6">
-              <strong class="text-gray-700">Role:</strong> Co-lead, methods development
-            </p>
-            <div class="flex flex-wrap gap-3">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/39984494/" target="_blank" rel="noopener" class="project-link">
-                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                Paper (npj Genom. Med.)
-              </a>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -586,6 +462,124 @@
               <p class="text-sm text-gray-600">Improving diagnostic precision for childhood cancers</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <h2 class="section-heading">Projects</h2>
+        <p class="text-gray-600 max-w-2xl mb-12">
+          Selected work in clinical AI, genomics, and translational informatics.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Project 1: cfDNA Fragmentomics -->
+          <article class="project-card">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="project-tag">Liquid Biopsy</span>
+              <span class="project-tag">cfDNA</span>
+              <span class="project-tag">Medulloblastoma</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              cfDNA Fragmentomics for Medulloblastoma Subtyping
+            </h3>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Problem:</strong> Invasive tissue biopsies are required for CNS tumor molecular subtyping, limiting diagnostic options.
+            </p>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Solution:</strong> Developed a cfDNA fragmentomics framework that identifies genome-wide fragmentation signatures in cerebrospinal fluid predictive of medulloblastoma molecular subtypes, achieving near-perfect classification accuracy (AUC = 0.94).
+            </p>
+            <p class="text-gray-600 mb-6">
+              <strong class="text-gray-700">Role:</strong> First author, lead developer
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.nature.com/articles/s41698-025-01067-5" target="_blank" rel="noopener" class="project-link">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Paper (npj Precis. Onc.)
+              </a>
+              <a href="https://github.com/amarkowitzchla/project-mb-mrs-classification" target="_blank" rel="noopener" class="project-link">
+                <svg class="w-4 h-4 mr-1.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: MAA Pipeline -->
+          <article class="project-card">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="project-tag">Methylation</span>
+              <span class="project-tag">MLOps</span>
+              <span class="project-tag">Clinical</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Methylation Array Analysis (MAA) Pipeline
+            </h3>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Problem:</strong> Manual classification of CNS tumors is time-consuming and inconsistent across institutions.
+            </p>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Solution:</strong> Developed an MLOps framework for DNA methylation-based CNS tumor classification with continuous training and validation pipelines, classifying over 100 cancer types. Used weekly by CHLA's integrated neuro-oncology tumor board.
+            </p>
+            <p class="text-gray-600 mb-6">
+              <strong class="text-gray-700">Role:</strong> Lead developer and clinical integration
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://www.medrxiv.org/content/10.1101/2024.01.25.24301176v1" target="_blank" rel="noopener" class="project-link">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Preprint
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Classiflow -->
+          <article class="project-card">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="project-tag">Clinical AI</span>
+              <span class="project-tag">MLOps</span>
+              <span class="project-tag">Model Governance</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Classiflow: Promotion-Gated Clinical AI
+            </h3>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Problem:</strong> Clinical machine-learning models require reproducible validation, transparent versioning, and safeguards before they can support patient-facing workflows.
+            </p>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Solution:</strong> Building a promotion-gated framework for versioned multimodal models, with governed evaluation and explicit quality controls between research, validation, and clinical integration.
+            </p>
+            <p class="text-gray-600 mb-6">
+              <strong class="text-gray-700">Role:</strong> Clinical data science and model governance
+            </p>
+          </article>
+
+          <!-- Project 4: Clinical Genomics -->
+          <article class="project-card">
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="project-tag">CNV Analysis</span>
+              <span class="project-tag">Exome</span>
+              <span class="project-tag">Optical Genome Mapping</span>
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              Clinical Genomics & CNV Analysis
+            </h3>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Problem:</strong> Copy-number variants are often missed or misclassified in standard clinical exome sequencing workflows.
+            </p>
+            <p class="text-gray-600 mb-4">
+              <strong class="text-gray-700">Solution:</strong> Co-led studies demonstrating that concurrent CNV analysis during exome sequencing increases diagnostic yield, and that optical genome mapping improves interpretation of complex CNVs.
+            </p>
+            <p class="text-gray-600 mb-6">
+              <strong class="text-gray-700">Role:</strong> Co-lead, methods development
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://pubmed.ncbi.nlm.nih.gov/39984494/" target="_blank" rel="noopener" class="project-link">
+                <svg class="w-4 h-4 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                Paper (npj Genom. Med.)
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
