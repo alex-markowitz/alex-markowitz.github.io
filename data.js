@@ -32,7 +32,7 @@ const SITE_DATA = {
       "Pediatric Oncology"
     ],
     links: {
-      cv: "CV - Markowitz.pdf",
+      cv: "CV%20-%20Markowitz.pdf",
       linkedin: "https://www.linkedin.com/in/alexander-markowitz-phd-0063351b/",
       scholar: "https://scholar.google.com/citations?user=w7_8C10AAAAJ&hl=en",
       github: "https://github.com/alex-markowitz"
